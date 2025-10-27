@@ -43,10 +43,6 @@ The website follows a **modern architectural theme** — clean layout, grid-base
 - **Spring Web + Lombok** — Controller & model structure simplification
 - **Custom Exception Handling** — Uniform error responses
 
-### Database — (MongoDB Cloud)
-- **MongoDB Atlas URI:**  
-  `mongodb+srv://palsamarth9:sama.1234@cluster0.ptktblo.mongodb.net/?appName=Cluster0`
-
 ### Recommended Enhancements
 - **Redis Cache** — Cache project listings & gallery
 - **AWS S3 / CloudFront CDN** — Store & serve high-resolution project media
@@ -208,7 +204,7 @@ npm run dev
 
 **Backend** (`backend/src/main/resources/application.properties`):
 ```properties
-spring.data.mongodb.uri=mongodb+srv://palsamarth9:sama.1234@cluster0.ptktblo.mongodb.net/?appName=Cluster0
+
 jwt.secret=your_jwt_secret_key
 ```
 
